@@ -1,0 +1,70 @@
+.timer-container{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+  width: 484px;
+  height: 284px;
+  background: linear-gradient(to bottom, rgba(223, 231, 255, 0.12254901960784313) 18%,rgba(223, 231, 255, 0) 100%);
+  border: 1px solid #6d6c6cFF;
+  border-radius: 12px;
+}
+.focus-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+}
+
+.focus-box ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.focus-box ul li {
+  color: white;
+  font-weight: 600;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  &:hover{
+    background-color: rgb(30, 30, 30);
+  }
+}
+
+.timer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+}
+
+.timer span {
+  font-size: 55px;
+  font-weight: 600;
+  color: white;
+}
+
+.start-time{
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  height: 50px;
+}
+
+.start-time button{
+  width: 200px;
+  border-radius: 10px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  cursor: pointer;
+  transition: linear 0.2s;
+  &:hover {
+    background-color: aliceblue;
+    color: black;
+  }
+}

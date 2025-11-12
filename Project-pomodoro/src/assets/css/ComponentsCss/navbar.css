@@ -1,0 +1,46 @@
+.nav-bar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+.logo {
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.info-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: 10px;
+  &:active{
+    scale: 0.9;
+  }
+}
+.list{
+  margin-right: 110px;
+}
+
+.nav-bar > .list ul {
+  display: flex;
+  list-style: none;
+  overflow: hidden;
+  background-color: rgb(22, 22, 22);
+  border-radius: 10px;
+}
+.nav-bar > .list li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 5px;
+  width: 70px;
+  color: rgb(255, 255, 255);
+  transition: linear 0.4s;
+  cursor: pointer;
+  &:hover{
+    background-color: rgb(15, 15, 15);
+  }
+}
